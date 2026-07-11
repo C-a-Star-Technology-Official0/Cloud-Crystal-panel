@@ -1,0 +1,113 @@
+/* ===== Design for Terminal - C.a. Star ===== */
+@import url('https://fonts.googleapis.com/css?family=Source+Code+Pro');
+
+#terminal-body {
+    background: radial-gradient(circle at center, #0a0a0a, #000000);
+    margin: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+#terminal {
+    font-family: 'Source Code Pro', monospace;
+    color: #d4d4d4;
+    background: radial-gradient(circle at center, #0a0a0a, #000000);
+    font-size: 12px;
+    line-height: 14px;
+    padding: 10px 10px 0;
+    box-sizing: border-box;
+    height: 500px;
+    max-height: 500px;
+    overflow-y: auto;
+    overflow-x: hidden;
+    border-radius: 5px 5px 0 0;
+    border: 1px solid rgba(255, 255, 255, 0.03);
+}
+
+#terminal > .cmd {
+    padding: 1px 0;
+    word-wrap: break-word;
+    white-space: pre-wrap;
+}
+
+#terminal_input {
+    width: 100%;
+    background: radial-gradient(circle at center, #0a0a0a, #000000);
+    border-radius: 0 0 5px 5px;
+    padding: 0 0 0 10px !important;
+    border: 1px solid rgba(255, 255, 255, 0.03);
+    border-top: none;
+}
+
+.terminal_input--input,
+.terminal_input--prompt {
+    font-family: 'Source Code Pro', monospace;
+    margin-bottom: 0;
+    border: 0 !important;
+    background: transparent !important;
+    color: #d4d4d4;
+    font-size: 12px;
+    padding: 1px 0 4px !important;
+}
+.terminal_input--input {
+    margin-left: 6px;
+    line-height: 1;
+    outline: none !important;
+}
+
+.terminal-notify {
+    position: absolute;
+    right: 30px;
+    bottom: 30px;
+    padding: 3.5px 7px;
+    border-radius: 3px;
+    background: linear-gradient(135deg, #1a1a1a, #0a0a0a);
+    color: #d4d4d4;
+    opacity: .5;
+    font-size: 16px;
+    cursor: pointer;
+    z-index: 10;
+    border: 1px solid #222222;
+}
+.terminal-notify:hover {
+    opacity: .9;
+    background: linear-gradient(135deg, #2a2a2a, #1a1a1a);
+}
+
+/* ===== ANSI Colors - C.a. Star ===== */
+.ansi-black-fg { color: #000000; }
+.ansi-red-fg { color: #662222; }
+.ansi-green-fg { color: #226644; }
+.ansi-yellow-fg { color: #664422; }
+.ansi-blue-fg { color: #224466; }
+.ansi-magenta-fg { color: #442266; }
+.ansi-cyan-fg { color: #224466; }
+.ansi-white-fg { color: #d4d4d4; }
+
+.ansi-bright-black-fg { color: #444444; }
+.ansi-bright-red-fg { color: #ff4444; }
+.ansi-bright-green-fg { color: #44ff88; }
+.ansi-bright-yellow-fg { color: #ffaa44; }
+.ansi-bright-blue-fg { color: #4488ff; }
+.ansi-bright-magenta-fg { color: #8844ff; }
+.ansi-bright-cyan-fg { color: #44ffaa; }
+.ansi-bright-white-fg { color: #ffffff; }
+
+.ansi-black-bg { background: #000000; }
+.ansi-red-bg { background: #441111; }
+.ansi-green-bg { background: #114422; }
+.ansi-yellow-bg { background: #442211; }
+.ansi-blue-bg { background: #112244; }
+.ansi-magenta-bg { background: #221144; }
+.ansi-cyan-bg { background: #112244; }
+.ansi-white-bg { background: #222222; }
+
+.ansi-bright-black-bg { background: #333333; }
+.ansi-bright-red-bg { background: #662222; }
+.ansi-bright-green-bg { background: #226644; }
+.ansi-bright-yellow-bg { background: #664422; }
+.ansi-bright-blue-bg { background: #224466; }
+.ansi-bright-magenta-bg { background: #442266; }
+.ansi-bright-cyan-bg { background: #226644; }
+.ansi-bright-white-bg { background: #444444; }
